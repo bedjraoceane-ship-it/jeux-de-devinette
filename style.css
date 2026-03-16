@@ -1,0 +1,49 @@
+body{
+    background: linear-gradient(135deg,#141e30,#243b55);
+    color:white;
+    font-family: Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:#111;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    width:350px;
+    box-shadow:0 0 20px black;
+}
+
+#question{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+button{
+    display:block;
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:none;
+    border-radius:8px;
+    background:#00c6ff;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#0096c7;
+}
+
+#message{
+    margin-top:15px;
+    font-size:18px;
+}
+
+.score{
+    margin-top:15px;
+}
